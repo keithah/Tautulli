@@ -7,7 +7,7 @@ on:
 jobs:
   stale:
     name: Check Issues / PRs
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - name: Stale
         uses: actions/stale@v9

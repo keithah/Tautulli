@@ -7,7 +7,7 @@ on:
 jobs:
   check-branch:
     name: Check Pull Request
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4

@@ -7,7 +7,7 @@ on:
 jobs:
   label:
     name: Label Issues
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - name: Label Issues
         uses: dessant/label-actions@v4
